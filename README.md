@@ -205,8 +205,8 @@
 <img src="assets/section-writing.webp" width="100%" alt="Learning in public — 원리를 파고든 과정을 기록합니다."/>
 
 <!-- BLOG-POST-LIST:START -->
+- 2026-12-04 — [Claude memory 도구 경로 검사를 통과해도 /memories 밖에 써지는 경우](https://velog.io/@jungseonw00/claude-memory-tool-path-traversal)
 - 2026-12-02 — [Claude Code PreToolUse 훅이 exit 1이면 명령이 그대로 실행되는 이유](https://velog.io/@jungseonw00/claude-code-pretooluse-hook-exit-code-2)
 - 2026-11-30 — [Claude API 429가 ITPM 한도 아래에서도 뜨는 이유](https://velog.io/@jungseonw00/claude-429-rate-limit-token-bucket)
 - 2026-11-27 — [chat template이 어긋나면 모델이 역할 경계를 잃는 이유](https://velog.io/@jungseonw00/chat-template-add-generation-prompt)
-- 2026-11-25 — [attention sink: 첫 토큰 4개를 버리면 PPL 5.40이 5158이 된다](https://velog.io/@jungseonw00/attention-sink-streaming-llm)
-- 2026-11-23 — [Claude Java SDK는 잘린 tool_use input을 {}로 바꾼다](https://velog.io/@jungseonw00/claude-streaming-tool-input-json-delta)<!-- BLOG-POST-LIST:END -->
+- 2026-11-25 — [attention sink: 첫 토큰 4개를 버리면 PPL 5.40이 5158이 된다](https://velog.io/@jungseonw00/attention-sink-streaming-llm)<!-- BLOG-POST-LIST:END -->
