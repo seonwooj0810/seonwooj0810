@@ -205,8 +205,8 @@
 <img src="assets/section-writing.webp" width="100%" alt="Learning in public — 원리를 파고든 과정을 기록합니다."/>
 
 <!-- BLOG-POST-LIST:START -->
+- 2026-12-09 — [Claude 도구 루프에서 thinking 블록을 빼면 400이 나는 이유](https://velog.io/@jungseonw00/claude-thinking-signature-tool-use)
 - 2026-12-07 — [Claude str_replace에 No match found가 뜨는 이유와 재시도 설계](https://velog.io/@jungseonw00/claude-str-replace-unique-match-retry)
 - 2026-12-04 — [Claude memory 도구 경로 검사를 통과해도 /memories 밖에 써지는 경우](https://velog.io/@jungseonw00/claude-memory-tool-path-traversal)
 - 2026-12-02 — [Claude Code PreToolUse 훅이 exit 1이면 명령이 그대로 실행되는 이유](https://velog.io/@jungseonw00/claude-code-pretooluse-hook-exit-code-2)
-- 2026-11-30 — [Claude API 429가 ITPM 한도 아래에서도 뜨는 이유](https://velog.io/@jungseonw00/claude-429-rate-limit-token-bucket)
-- 2026-11-27 — [chat template이 어긋나면 모델이 역할 경계를 잃는 이유](https://velog.io/@jungseonw00/chat-template-add-generation-prompt)<!-- BLOG-POST-LIST:END -->
+- 2026-11-30 — [Claude API 429가 ITPM 한도 아래에서도 뜨는 이유](https://velog.io/@jungseonw00/claude-429-rate-limit-token-bucket)<!-- BLOG-POST-LIST:END -->
