@@ -14,8 +14,8 @@
 <!-- OSS-LIST:START -->
 
 <p>
-  <img alt="Merged PRs: 88" src="https://img.shields.io/badge/Merged_PRs-88-704ad1?style=for-the-badge&amp;labelColor=242438"/>
-  <img alt="Projects contributed: 31" src="https://img.shields.io/badge/Projects-31-704ad1?style=for-the-badge&amp;labelColor=242438"/>
+  <img alt="Merged PRs: 90" src="https://img.shields.io/badge/Merged_PRs-90-704ad1?style=for-the-badge&amp;labelColor=242438"/>
+  <img alt="Projects contributed: 33" src="https://img.shields.io/badge/Projects-33-704ad1?style=for-the-badge&amp;labelColor=242438"/>
 </p>
 
 <details>
@@ -138,21 +138,37 @@
 - [**#43022**](https://github.com/dbeaver/dbeaver/pull/43022 "dbeaver/dbeaver#41239 Map PostgreSQL &quot;char&quot; type to CHAR regardless of type category") dbeaver/dbeaver#41239 Map PostgreSQL "char" type to CHA…
 - [**#42665**](https://github.com/dbeaver/dbeaver/pull/42665 "dbeaver/dbeaver#41407 Hide internal Firebird domains from column type list") dbeaver/dbeaver#41407 Hide internal Firebird domains fr…
 
-<img src="https://github.com/swagger-api.png" width="16" height="16"/> **[swagger-parser](https://github.com/swagger-api/swagger-parser)** `1`
-
-- [**#2349**](https://github.com/swagger-api/swagger-parser/pull/2349 "Resolve same-named schemas from different files as distinct components (fixes #2333)") Resolve same-named schemas from different files as dist…
-
 <img src="https://github.com/rubenlagus.png" width="16" height="16"/> **[TelegramBots](https://github.com/rubenlagus/TelegramBots)** `1`
 
 - [**#1618**](https://github.com/rubenlagus/TelegramBots/pull/1618 "fix: register abilities automatically on first update (#1354)") fix: register abilities automatically on first update (…
 
-<img src="https://github.com/spring-projects.png" width="16" height="16"/> **[spring-amqp](https://github.com/spring-projects/spring-amqp)** `1`
+<img src="https://github.com/spring-projects.png" width="16" height="16"/> **[spring-framework](https://github.com/spring-projects/spring-framework)** `1`
 
-- [**#3843**](https://github.com/spring-projects/spring-amqp/pull/3843 "GH-3839: Call stateless retry recoverer in AMQP 1.0 container") GH-3839: Call stateless retry recoverer in AMQP 1.0 con…
+- [**#36935**](https://github.com/spring-projects/spring-framework/pull/36935 "Suppress CGLIB validation WARN for lifecycle callbacks") Suppress CGLIB validation WARN for lifecycle callbacks
+
+<img src="https://github.com/swagger-api.png" width="16" height="16"/> **[swagger-parser](https://github.com/swagger-api/swagger-parser)** `1`
+
+- [**#2349**](https://github.com/swagger-api/swagger-parser/pull/2349 "Resolve same-named schemas from different files as distinct components (fixes #2333)") Resolve same-named schemas from different files as dist…
+
+<img src="https://github.com/cathrynlavery.png" width="16" height="16"/> **[diagram-design](https://github.com/cathrynlavery/diagram-design)** `1`
+
+- [**#633**](https://github.com/cathrynlavery/diagram-design/pull/633 "fix(verify): escape unencodable finding text on legacy consoles") fix(verify): escape unencodable finding text on legacy …
+
+<img src="https://github.com/wshobson.png" width="16" height="16"/> **[agents](https://github.com/wshobson/agents)** `1`
+
+- [**#820**](https://github.com/wshobson/agents/pull/820 "fix(game-development): make two godot-gdscript-patterns examples parse in Godot 4") fix(game-development): make two godot-gdscript-patterns…
 
 <img src="https://github.com/FasterXML.png" width="16" height="16"/> **[jackson-modules-java8](https://github.com/FasterXML/jackson-modules-java8)** `1`
 
 - [**#386**](https://github.com/FasterXML/jackson-modules-java8/pull/386 "Add `JavaTimeFeature.ALWAYS_WRITE_SUBSECOND_DIGITS` (#76)") Add `JavaTimeFeature.ALWAYS_WRITE_SUBSECOND_DIGITS` (#7…
+
+<img src="https://github.com/spring-projects.png" width="16" height="16"/> **[spring-ldap](https://github.com/spring-projects/spring-ldap)** `1`
+
+- [**#1867**](https://github.com/spring-projects/spring-ldap/pull/1867 "Support Binary Values in EqualsFilter") Support Binary Values in EqualsFilter
+
+<img src="https://github.com/spring-projects.png" width="16" height="16"/> **[spring-amqp](https://github.com/spring-projects/spring-amqp)** `1`
+
+- [**#3843**](https://github.com/spring-projects/spring-amqp/pull/3843 "GH-3839: Call stateless retry recoverer in AMQP 1.0 container") GH-3839: Call stateless retry recoverer in AMQP 1.0 con…
 
 <img src="https://github.com/spring-projects.png" width="16" height="16"/> **[spring-tools](https://github.com/spring-projects/spring-tools)** `1`
 
@@ -162,21 +178,13 @@
 
 - [**#371**](https://github.com/spring-cloud/spring-cloud-bus/pull/371 "GH-367 Do not initialize classes named in ack events") GH-367 Do not initialize classes named in ack events
 
-<img src="https://github.com/spring-projects.png" width="16" height="16"/> **[spring-security](https://github.com/spring-projects/spring-security)** `1`
-
-- [**#19341**](https://github.com/spring-projects/spring-security/pull/19341 "Avoid spring-core in password encoder validation") Avoid spring-core in password encoder validation
-
-<img src="https://github.com/wshobson.png" width="16" height="16"/> **[agents](https://github.com/wshobson/agents)** `1`
-
-- [**#820**](https://github.com/wshobson/agents/pull/820 "fix(game-development): make two godot-gdscript-patterns examples parse in Godot 4") fix(game-development): make two godot-gdscript-patterns…
-
 <img src="https://github.com/mybatis.png" width="16" height="16"/> **[spring](https://github.com/mybatis/spring)** `1`
 
 - [**#1258**](https://github.com/mybatis/spring/pull/1258 "fix: exclude annotation types from mapper candidate components") fix: exclude annotation types from mapper candidate com…
 
-<img src="https://github.com/spring-projects.png" width="16" height="16"/> **[spring-framework](https://github.com/spring-projects/spring-framework)** `1`
+<img src="https://github.com/spring-projects.png" width="16" height="16"/> **[spring-security](https://github.com/spring-projects/spring-security)** `1`
 
-- [**#36935**](https://github.com/spring-projects/spring-framework/pull/36935 "Suppress CGLIB validation WARN for lifecycle callbacks") Suppress CGLIB validation WARN for lifecycle callbacks
+- [**#19341**](https://github.com/spring-projects/spring-security/pull/19341 "Avoid spring-core in password encoder validation") Avoid spring-core in password encoder validation
 
 <img src="https://github.com/spring-projects.png" width="16" height="16"/> **[spring-boot](https://github.com/spring-projects/spring-boot)** `1`
 
