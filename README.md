@@ -218,8 +218,8 @@
 <img src="assets/section-writing.webp" width="100%" alt="Learning in public — 원리를 파고든 과정을 기록합니다."/>
 
 <!-- BLOG-POST-LIST:START -->
+- 2026-12-16 — [fp16 학습 loss nan의 원인과 GradScaler가 step을 건너뛰는 규칙](https://velog.io/@jungseonw00/fp16-loss-nan-gradscaler)
 - 2026-12-14 — [FlashAttention은 N×N 행렬 없이 softmax를 어떻게 계산할까](https://velog.io/@jungseonw00/flashattention-online-softmax-tiling)
 - 2026-12-11 — [E5 query:·passage: 접두사를 바꿔 달면 검색 순위가 밀리는 이유](https://velog.io/@jungseonw00/e5-query-passage-prefix)
 - 2026-12-09 — [Claude 도구 루프에서 thinking 블록을 빼면 400이 나는 이유](https://velog.io/@jungseonw00/claude-thinking-signature-tool-use)
-- 2026-12-07 — [Claude str_replace에 No match found가 뜨는 이유와 재시도 설계](https://velog.io/@jungseonw00/claude-str-replace-unique-match-retry)
-- 2026-12-04 — [Claude memory 도구 경로 검사를 통과해도 /memories 밖에 써지는 경우](https://velog.io/@jungseonw00/claude-memory-tool-path-traversal)<!-- BLOG-POST-LIST:END -->
+- 2026-12-07 — [Claude str_replace에 No match found가 뜨는 이유와 재시도 설계](https://velog.io/@jungseonw00/claude-str-replace-unique-match-retry)<!-- BLOG-POST-LIST:END -->
