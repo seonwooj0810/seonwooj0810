@@ -14,7 +14,7 @@
 <!-- OSS-LIST:START -->
 
 <p>
-  <img alt="Merged PRs: 90" src="https://img.shields.io/badge/Merged_PRs-90-704ad1?style=for-the-badge&amp;labelColor=242438"/>
+  <img alt="Merged PRs: 91" src="https://img.shields.io/badge/Merged_PRs-91-704ad1?style=for-the-badge&amp;labelColor=242438"/>
   <img alt="Projects contributed: 33" src="https://img.shields.io/badge/Projects-33-704ad1?style=for-the-badge&amp;labelColor=242438"/>
 </p>
 
@@ -113,34 +113,35 @@
 - [**#1613**](https://github.com/FasterXML/jackson-core/pull/1613 "Add JsonReadFeature.ALLOW_HEXADECIMAL_NUMBERS for JSON5-style hex literals (#707)") Add JsonReadFeature.ALLOW_HEXADECIMAL_NUMBERS for JSON5…
 - [**#1614**](https://github.com/FasterXML/jackson-core/pull/1614 "Preserve explicit &quot;+&quot; sign across buffer boundaries for &quot;+0...&quot; on async parser") Preserve explicit "+" sign across buffer boundaries for…
 
+<img src="https://github.com/cathrynlavery.png" width="16" height="16"/> **[diagram-design](https://github.com/cathrynlavery/diagram-design)** `2`
+
+- [**#668**](https://github.com/cathrynlavery/diagram-design/pull/668 "fix(service-blueprint): decode character references in cell names and labels") fix(service-blueprint): decode character references in …
+- [**#633**](https://github.com/cathrynlavery/diagram-design/pull/633 "fix(verify): escape unencodable finding text on legacy consoles") fix(verify): escape unencodable finding text on legacy …
+
 <img src="https://github.com/netty.png" width="16" height="16"/> **[netty](https://github.com/netty/netty)** `2`
 
 - [**#17104**](https://github.com/netty/netty/pull/17104 "Fix NPE in AbstractNioChannel.removeReadOp() after concurrent deregistration") Fix NPE in AbstractNioChannel.removeReadOp() after conc…
 - [**#17140**](https://github.com/netty/netty/pull/17140 "Avoid classloader leak via GlobalEventExecutor terminationFuture failure") Avoid classloader leak via GlobalEventExecutor terminat…
-
-<img src="https://github.com/michael-denyer.png" width="16" height="16"/> **[pstack-claude](https://github.com/michael-denyer/pstack-claude)** `2`
-
-- [**#498**](https://github.com/michael-denyer/pstack-claude/pull/498 "Map reflect's copy destinations to Pi's and Codex's skill folders") Map reflect's copy destinations to Pi's and Codex's ski…
-- [**#478**](https://github.com/michael-denyer/pstack-claude/pull/478 "Treat setext and tab-separated headings as headings in check-playbooks") Treat setext and tab-separated headings as headings in …
 
 <img src="https://github.com/thedotmack.png" width="16" height="16"/> **[claude-mem](https://github.com/thedotmack/claude-mem)** `2`
 
 - [**#6647**](https://github.com/thedotmack/claude-mem/pull/6647 "fix(work-view): drop a bad level, a non-list review list and ownerMove on a closed request on the retry (#6645)") fix(work-view): drop a bad level, a non-list review lis…
 - [**#6569**](https://github.com/thedotmack/claude-mem/pull/6569 "fix(work-view): drop the weakest story preferences on the retry instead of failing at 31+ (#6568)") fix(work-view): drop the weakest story preferences on t…
 
-<img src="https://github.com/springdoc.png" width="16" height="16"/> **[springdoc-openapi](https://github.com/springdoc/springdoc-openapi)** `2`
-
-- [**#3296**](https://github.com/springdoc/springdoc-openapi/pull/3296 "Fix #3282: preserve nest() version predicate across all routes in nest") Fix #3282: preserve nest() version predicate across all…
-- [**#3292**](https://github.com/springdoc/springdoc-openapi/pull/3292 "Make WebProperties and WebMvcProperties optional in SwaggerConfig") Make WebProperties and WebMvcProperties optional in Swa…
-
 <img src="https://github.com/dbeaver.png" width="16" height="16"/> **[dbeaver](https://github.com/dbeaver/dbeaver)** `2`
 
 - [**#43022**](https://github.com/dbeaver/dbeaver/pull/43022 "dbeaver/dbeaver#41239 Map PostgreSQL &quot;char&quot; type to CHAR regardless of type category") dbeaver/dbeaver#41239 Map PostgreSQL "char" type to CHA…
 - [**#42665**](https://github.com/dbeaver/dbeaver/pull/42665 "dbeaver/dbeaver#41407 Hide internal Firebird domains from column type list") dbeaver/dbeaver#41407 Hide internal Firebird domains fr…
 
-<img src="https://github.com/rubenlagus.png" width="16" height="16"/> **[TelegramBots](https://github.com/rubenlagus/TelegramBots)** `1`
+<img src="https://github.com/springdoc.png" width="16" height="16"/> **[springdoc-openapi](https://github.com/springdoc/springdoc-openapi)** `2`
 
-- [**#1618**](https://github.com/rubenlagus/TelegramBots/pull/1618 "fix: register abilities automatically on first update (#1354)") fix: register abilities automatically on first update (…
+- [**#3296**](https://github.com/springdoc/springdoc-openapi/pull/3296 "Fix #3282: preserve nest() version predicate across all routes in nest") Fix #3282: preserve nest() version predicate across all…
+- [**#3292**](https://github.com/springdoc/springdoc-openapi/pull/3292 "Make WebProperties and WebMvcProperties optional in SwaggerConfig") Make WebProperties and WebMvcProperties optional in Swa…
+
+<img src="https://github.com/michael-denyer.png" width="16" height="16"/> **[pstack-claude](https://github.com/michael-denyer/pstack-claude)** `2`
+
+- [**#498**](https://github.com/michael-denyer/pstack-claude/pull/498 "Map reflect's copy destinations to Pi's and Codex's skill folders") Map reflect's copy destinations to Pi's and Codex's ski…
+- [**#478**](https://github.com/michael-denyer/pstack-claude/pull/478 "Treat setext and tab-separated headings as headings in check-playbooks") Treat setext and tab-separated headings as headings in …
 
 <img src="https://github.com/spring-projects.png" width="16" height="16"/> **[spring-framework](https://github.com/spring-projects/spring-framework)** `1`
 
@@ -150,21 +151,17 @@
 
 - [**#2349**](https://github.com/swagger-api/swagger-parser/pull/2349 "Resolve same-named schemas from different files as distinct components (fixes #2333)") Resolve same-named schemas from different files as dist…
 
-<img src="https://github.com/cathrynlavery.png" width="16" height="16"/> **[diagram-design](https://github.com/cathrynlavery/diagram-design)** `1`
-
-- [**#633**](https://github.com/cathrynlavery/diagram-design/pull/633 "fix(verify): escape unencodable finding text on legacy consoles") fix(verify): escape unencodable finding text on legacy …
-
 <img src="https://github.com/wshobson.png" width="16" height="16"/> **[agents](https://github.com/wshobson/agents)** `1`
 
 - [**#820**](https://github.com/wshobson/agents/pull/820 "fix(game-development): make two godot-gdscript-patterns examples parse in Godot 4") fix(game-development): make two godot-gdscript-patterns…
 
+<img src="https://github.com/rubenlagus.png" width="16" height="16"/> **[TelegramBots](https://github.com/rubenlagus/TelegramBots)** `1`
+
+- [**#1618**](https://github.com/rubenlagus/TelegramBots/pull/1618 "fix: register abilities automatically on first update (#1354)") fix: register abilities automatically on first update (…
+
 <img src="https://github.com/FasterXML.png" width="16" height="16"/> **[jackson-modules-java8](https://github.com/FasterXML/jackson-modules-java8)** `1`
 
 - [**#386**](https://github.com/FasterXML/jackson-modules-java8/pull/386 "Add `JavaTimeFeature.ALWAYS_WRITE_SUBSECOND_DIGITS` (#76)") Add `JavaTimeFeature.ALWAYS_WRITE_SUBSECOND_DIGITS` (#7…
-
-<img src="https://github.com/spring-projects.png" width="16" height="16"/> **[spring-ldap](https://github.com/spring-projects/spring-ldap)** `1`
-
-- [**#1867**](https://github.com/spring-projects/spring-ldap/pull/1867 "Support Binary Values in EqualsFilter") Support Binary Values in EqualsFilter
 
 <img src="https://github.com/spring-projects.png" width="16" height="16"/> **[spring-amqp](https://github.com/spring-projects/spring-amqp)** `1`
 
@@ -174,17 +171,21 @@
 
 - [**#2071**](https://github.com/spring-projects/spring-tools/pull/2071 "GH-1832: put the API version into the version path segment of live request mapping URLs") GH-1832: put the API version into the version path segm…
 
-<img src="https://github.com/spring-cloud.png" width="16" height="16"/> **[spring-cloud-bus](https://github.com/spring-cloud/spring-cloud-bus)** `1`
+<img src="https://github.com/spring-projects.png" width="16" height="16"/> **[spring-ldap](https://github.com/spring-projects/spring-ldap)** `1`
 
-- [**#371**](https://github.com/spring-cloud/spring-cloud-bus/pull/371 "GH-367 Do not initialize classes named in ack events") GH-367 Do not initialize classes named in ack events
+- [**#1867**](https://github.com/spring-projects/spring-ldap/pull/1867 "Support Binary Values in EqualsFilter") Support Binary Values in EqualsFilter
+
+<img src="https://github.com/spring-projects.png" width="16" height="16"/> **[spring-security](https://github.com/spring-projects/spring-security)** `1`
+
+- [**#19341**](https://github.com/spring-projects/spring-security/pull/19341 "Avoid spring-core in password encoder validation") Avoid spring-core in password encoder validation
 
 <img src="https://github.com/mybatis.png" width="16" height="16"/> **[spring](https://github.com/mybatis/spring)** `1`
 
 - [**#1258**](https://github.com/mybatis/spring/pull/1258 "fix: exclude annotation types from mapper candidate components") fix: exclude annotation types from mapper candidate com…
 
-<img src="https://github.com/spring-projects.png" width="16" height="16"/> **[spring-security](https://github.com/spring-projects/spring-security)** `1`
+<img src="https://github.com/spring-cloud.png" width="16" height="16"/> **[spring-cloud-bus](https://github.com/spring-cloud/spring-cloud-bus)** `1`
 
-- [**#19341**](https://github.com/spring-projects/spring-security/pull/19341 "Avoid spring-core in password encoder validation") Avoid spring-core in password encoder validation
+- [**#371**](https://github.com/spring-cloud/spring-cloud-bus/pull/371 "GH-367 Do not initialize classes named in ack events") GH-367 Do not initialize classes named in ack events
 
 <img src="https://github.com/spring-projects.png" width="16" height="16"/> **[spring-boot](https://github.com/spring-projects/spring-boot)** `1`
 
