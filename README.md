@@ -14,8 +14,8 @@
 <!-- OSS-LIST:START -->
 
 <p>
-  <img alt="Merged PRs: 91" src="https://img.shields.io/badge/Merged_PRs-91-704ad1?style=for-the-badge&amp;labelColor=242438"/>
-  <img alt="Projects contributed: 33" src="https://img.shields.io/badge/Projects-33-704ad1?style=for-the-badge&amp;labelColor=242438"/>
+  <img alt="Merged PRs: 92" src="https://img.shields.io/badge/Merged_PRs-92-704ad1?style=for-the-badge&amp;labelColor=242438"/>
+  <img alt="Projects contributed: 34" src="https://img.shields.io/badge/Projects-34-704ad1?style=for-the-badge&amp;labelColor=242438"/>
 </p>
 
 <details>
@@ -143,6 +143,10 @@
 - [**#498**](https://github.com/michael-denyer/pstack-claude/pull/498 "Map reflect's copy destinations to Pi's and Codex's skill folders") Map reflect's copy destinations to Pi's and Codex's ski…
 - [**#478**](https://github.com/michael-denyer/pstack-claude/pull/478 "Treat setext and tab-separated headings as headings in check-playbooks") Treat setext and tab-separated headings as headings in …
 
+<img src="https://github.com/rubenlagus.png" width="16" height="16"/> **[TelegramBots](https://github.com/rubenlagus/TelegramBots)** `1`
+
+- [**#1618**](https://github.com/rubenlagus/TelegramBots/pull/1618 "fix: register abilities automatically on first update (#1354)") fix: register abilities automatically on first update (…
+
 <img src="https://github.com/spring-projects.png" width="16" height="16"/> **[spring-framework](https://github.com/spring-projects/spring-framework)** `1`
 
 - [**#36935**](https://github.com/spring-projects/spring-framework/pull/36935 "Suppress CGLIB validation WARN for lifecycle callbacks") Suppress CGLIB validation WARN for lifecycle callbacks
@@ -151,17 +155,21 @@
 
 - [**#2349**](https://github.com/swagger-api/swagger-parser/pull/2349 "Resolve same-named schemas from different files as distinct components (fixes #2333)") Resolve same-named schemas from different files as dist…
 
+<img src="https://github.com/jdbi.png" width="16" height="16"/> **[jdbi](https://github.com/jdbi/jdbi)** `1`
+
+- [**#3062**](https://github.com/jdbi/jdbi/pull/3062 "Bind each PreparedBatch row with the argument factory for its own type") Bind each PreparedBatch row with the argument factory f…
+
 <img src="https://github.com/wshobson.png" width="16" height="16"/> **[agents](https://github.com/wshobson/agents)** `1`
 
 - [**#820**](https://github.com/wshobson/agents/pull/820 "fix(game-development): make two godot-gdscript-patterns examples parse in Godot 4") fix(game-development): make two godot-gdscript-patterns…
 
-<img src="https://github.com/rubenlagus.png" width="16" height="16"/> **[TelegramBots](https://github.com/rubenlagus/TelegramBots)** `1`
-
-- [**#1618**](https://github.com/rubenlagus/TelegramBots/pull/1618 "fix: register abilities automatically on first update (#1354)") fix: register abilities automatically on first update (…
-
 <img src="https://github.com/FasterXML.png" width="16" height="16"/> **[jackson-modules-java8](https://github.com/FasterXML/jackson-modules-java8)** `1`
 
 - [**#386**](https://github.com/FasterXML/jackson-modules-java8/pull/386 "Add `JavaTimeFeature.ALWAYS_WRITE_SUBSECOND_DIGITS` (#76)") Add `JavaTimeFeature.ALWAYS_WRITE_SUBSECOND_DIGITS` (#7…
+
+<img src="https://github.com/spring-projects.png" width="16" height="16"/> **[spring-ldap](https://github.com/spring-projects/spring-ldap)** `1`
+
+- [**#1867**](https://github.com/spring-projects/spring-ldap/pull/1867 "Support Binary Values in EqualsFilter") Support Binary Values in EqualsFilter
 
 <img src="https://github.com/spring-projects.png" width="16" height="16"/> **[spring-amqp](https://github.com/spring-projects/spring-amqp)** `1`
 
@@ -171,21 +179,17 @@
 
 - [**#2071**](https://github.com/spring-projects/spring-tools/pull/2071 "GH-1832: put the API version into the version path segment of live request mapping URLs") GH-1832: put the API version into the version path segm…
 
-<img src="https://github.com/spring-projects.png" width="16" height="16"/> **[spring-ldap](https://github.com/spring-projects/spring-ldap)** `1`
+<img src="https://github.com/spring-cloud.png" width="16" height="16"/> **[spring-cloud-bus](https://github.com/spring-cloud/spring-cloud-bus)** `1`
 
-- [**#1867**](https://github.com/spring-projects/spring-ldap/pull/1867 "Support Binary Values in EqualsFilter") Support Binary Values in EqualsFilter
-
-<img src="https://github.com/spring-projects.png" width="16" height="16"/> **[spring-security](https://github.com/spring-projects/spring-security)** `1`
-
-- [**#19341**](https://github.com/spring-projects/spring-security/pull/19341 "Avoid spring-core in password encoder validation") Avoid spring-core in password encoder validation
+- [**#371**](https://github.com/spring-cloud/spring-cloud-bus/pull/371 "GH-367 Do not initialize classes named in ack events") GH-367 Do not initialize classes named in ack events
 
 <img src="https://github.com/mybatis.png" width="16" height="16"/> **[spring](https://github.com/mybatis/spring)** `1`
 
 - [**#1258**](https://github.com/mybatis/spring/pull/1258 "fix: exclude annotation types from mapper candidate components") fix: exclude annotation types from mapper candidate com…
 
-<img src="https://github.com/spring-cloud.png" width="16" height="16"/> **[spring-cloud-bus](https://github.com/spring-cloud/spring-cloud-bus)** `1`
+<img src="https://github.com/spring-projects.png" width="16" height="16"/> **[spring-security](https://github.com/spring-projects/spring-security)** `1`
 
-- [**#371**](https://github.com/spring-cloud/spring-cloud-bus/pull/371 "GH-367 Do not initialize classes named in ack events") GH-367 Do not initialize classes named in ack events
+- [**#19341**](https://github.com/spring-projects/spring-security/pull/19341 "Avoid spring-core in password encoder validation") Avoid spring-core in password encoder validation
 
 <img src="https://github.com/spring-projects.png" width="16" height="16"/> **[spring-boot](https://github.com/spring-projects/spring-boot)** `1`
 
