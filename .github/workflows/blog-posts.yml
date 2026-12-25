@@ -17,7 +17,7 @@ jobs:
       - name: velog 최신 글로 README 갱신
         uses: gautamkrishnar/blog-post-workflow@v1
         with:
-          feed_list: "https://v2.velog.io/rss/@jungseonw00"
+          feed_list: "https://v3.velog.io/rss/@jungseonw00"
           max_post_count: 5
           template: "$newline- $date — [$title]($url)"
           date_format: "yyyy-mm-dd"
