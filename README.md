@@ -222,8 +222,8 @@
 <img src="assets/section-writing.webp" width="100%" alt="Learning in public — 원리를 파고든 과정을 기록합니다."/>
 
 <!-- BLOG-POST-LIST:START -->
+- 2026-12-30 — [MCP 401 응답의 resource_metadata는 토큰을 어디에 묶나](https://velog.io/@jungseonw00/mcp-401-resource-metadata-audience)
 - 2026-12-28 — [llama-server -c 8192 -np 4에서 2048토큰 넘는 요청이 거절되는 이유](https://velog.io/@jungseonw00/llama-server-parallel-slot-context)
 - 2026-12-25 — [LangChain4j 도구 루프 상한이 동기 호출에서만 한 번 덜 허용하는 이유](https://velog.io/@jungseonw00/langchain4j-max-tool-calling-round-trips)
 - 2026-12-23 — [RecursiveCharacterTextSplitter에서 chunk_overlap이 0이 되는 이유](https://velog.io/@jungseonw00/langchain-recursive-splitter-chunk-overlap)
-- 2026-12-21 — [gradient checkpointing을 켜면 use_cache가 꺼지는 이유](https://velog.io/@jungseonw00/gradient-checkpointing-use-cache)
-- 2026-12-18 — [GQA num_key_value_heads 8이 KV 캐시를 4분의 1로 줄이는 방식](https://velog.io/@jungseonw00/gqa-num-key-value-heads-repeat-kv)<!-- BLOG-POST-LIST:END -->
+- 2026-12-21 — [gradient checkpointing을 켜면 use_cache가 꺼지는 이유](https://velog.io/@jungseonw00/gradient-checkpointing-use-cache)<!-- BLOG-POST-LIST:END -->
